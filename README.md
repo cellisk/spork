@@ -1,4 +1,4 @@
-# Jetpackcom
+# pullpractice
 このリポジトリは「[30日でできる！ OS自作入門](https://www.amazon.co.jp/dp/B00IR1HYI0)」という本を進めたときのログです。
 （1日ずつコードを少しずつ書いていきフルスクラッチでOSを開発しよう、という本です。）
 
